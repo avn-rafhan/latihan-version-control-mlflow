@@ -1,0 +1,24 @@
+# Mengabaikan virtual environment (SANGAT PENTING)
+.venv/
+venv/
+env/
+
+# Mengabaikan folder pengaturan lokal VS Code yang spesifik user
+.vscode/
+
+# Mengabaikan cache Python dan checkpoint Jupyter Notebook
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Mengabaikan file data (Dataset machine learning dilarang di-push ke GitHub jika besar)
+*.csv
+*.json
+*.xlsx
+data/
+
+# Mengabaikan file model yang dihasilkan (Ukurannya biasanya sangat besar)
+*.pkl
+*.h5
+*.pt
+*.onnx
